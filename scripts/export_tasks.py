@@ -2,10 +2,11 @@ import csv
 import psycopg2
 
 def export_to_csv():
+    connection = None
     try:
         connection = psycopg2.connect(
             user="postgres",
-            password="11052007", # Укажите ваш личный пароль!
+            password="11052007", # Вставьте ваш пароль!
             host="localhost",
             port="5432",
             database="task_manager_db"
